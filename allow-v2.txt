@@ -116,7 +116,8 @@
 
 # Сторонняя валидация (Apple Business / School)
 @vertexsmb.com
-@livephotoskit
+@apzones.com
+@apple-livephotoskit.com
 
 # ----------------------------------------------------------------------
 # Microsoft
