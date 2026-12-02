@@ -516,4 +516,8 @@ cdn.prod.website-files.com
 # TechCrunch correctly works
 insight.adsrvr.org
 
+# Nivk GmbH
+nivk.com
+www.nivk.com
+
 # end
