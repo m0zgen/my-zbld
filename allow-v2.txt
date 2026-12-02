@@ -520,4 +520,8 @@ insight.adsrvr.org
 nivk.com
 www.nivk.com
 
+# Yellowcat
+yellowcat.site
+www.yellowcat.site
+
 # end

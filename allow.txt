@@ -464,7 +464,12 @@ storage.ghost.io
 theapplewiki.com
 www.theapplewiki.com
 
+# Nivk
 nivk.com
 www.nivk.com
+
+# Yellowcat
+yellowcat.site
+www.yellowcat.site
 
 # end
