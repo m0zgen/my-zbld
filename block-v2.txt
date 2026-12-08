@@ -78,6 +78,9 @@ tazaromikaz.link
 vertiguzha.link
 zamorokeharu.link
 
+# Suspicious
+@darkorb.net
+
 # Adblocker detector and Ad loader
 # /(?:^|\.)stg.html-load\.com$/
 
