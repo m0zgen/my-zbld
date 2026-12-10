@@ -187,7 +187,7 @@
 @openbld.net
 @sys-adm.in
 @sysconf.io
-@system-checks.org
+system-checks.org
 
 # ----------------------------------------------------------------------
 # [ Gov, Financial ]
