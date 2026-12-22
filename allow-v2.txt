@@ -535,4 +535,8 @@ www.getfireshot.com
 tatrck.com
 www.tatrck.com
 
+# Fcheats
+fcheats.com
+www.fcheats.com
+
 # end
