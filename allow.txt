@@ -476,4 +476,16 @@ www.yellowcat.site
 onlyfans.com
 www.onlyfans.com
 
+# Getfireshot
+getfireshot.com
+www.getfireshot.com
+
+# Tatrck
+tatrck.com
+www.tatrck.com
+
+# Track
+# blocked: flexlinkspro.com
+track.flexlinkspro.com
+
 # end
