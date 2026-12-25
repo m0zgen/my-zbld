@@ -488,4 +488,12 @@ www.tatrck.com
 # blocked: flexlinkspro.com
 track.flexlinkspro.com
 
+# Diginetica
+diginetica.net
+www.diginetica.net
+cdn.diginetica.net
+api.diginetica.net
+catalog.diginetica.net
+recs.diginetica.net
+
 # end
