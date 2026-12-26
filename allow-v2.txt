@@ -551,9 +551,11 @@ api.diginetica.net
 catalog.diginetica.net
 recs.diginetica.net
 
-# VPN
+# VPN and his Marketing
 hotspotshield.com
 www.hotspotshield.com
 mydati.com
+clk.tradedoubler.com
+click.linksynergy.com
 
 # end
