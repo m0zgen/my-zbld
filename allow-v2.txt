@@ -551,4 +551,9 @@ api.diginetica.net
 catalog.diginetica.net
 recs.diginetica.net
 
+# VPN
+hotspotshield.com
+www.hotspotshield.com
+mydati.com
+
 # end
